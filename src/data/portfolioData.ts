@@ -1,3 +1,7 @@
+import crunchSpotImage from '../assets/images/project_crunch_spot_1796277103168.jpg';
+import internTrackImage from '../assets/images/project_interntrack_1796277103285.jpg';
+import leafDiseaseImage from '../assets/images/project_leaf_disease_1796277105262.jpg';
+
 export interface SkillItem {
   id: string;
   name: string;
@@ -48,7 +52,7 @@ export const PORTFOLIO_PROFILE = {
   githubHandle: 'github.com/nikhiljoshva (Placeholder)',
   // Replace with '/Nikhil_Joshva_T_Resume.pdf' once placed inside /public
   resumePdfUrl: '',
-  portraitImage: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_11.57.55_PM_66a7d963.jpeg',
+  portraitImage: `${import.meta.env.BASE_URL}assets/aistudio/WhatsApp_Image_2026-12-02_at_11.57.55_PM_66a7d963.jpeg`,
 };
 
 export const HERO_ROLES = [
@@ -224,7 +228,7 @@ export const PROJECTS: ProjectItem[] = [
       'Interactive category filtering and cart flow',
       'Responsive dark-mode layout for desktop and mobile',
     ],
-    image: '/src/assets/images/project_crunch_spot_1796277103168.jpg',
+    image: crunchSpotImage,
     accentColor: 'from-violet-500/20 via-purple-500/10 to-transparent',
     githubUrl: '#project-crunch-spot-github',
     liveUrl: '#project-crunch-spot-demo',
@@ -245,7 +249,7 @@ export const PROJECTS: ProjectItem[] = [
       'Interview preparation',
       'Student quiz feature',
     ],
-    image: '/src/assets/images/project_interntrack_1796277103285.jpg',
+    image: internTrackImage,
     accentColor: 'from-sky-500/20 via-violet-500/10 to-transparent',
     githubUrl: '#project-interntrack-github',
     liveUrl: '#project-interntrack-demo',
@@ -266,7 +270,7 @@ export const PROJECTS: ProjectItem[] = [
       'Delete tasks',
       'Mark tasks as completed',
     ],
-    image: '/src/assets/images/project_leaf_disease_1796277105262.jpg',
+    image: leafDiseaseImage,
     accentColor: 'from-blue-500/20 via-indigo-500/10 to-transparent',
     githubUrl: '#project-leaf-disease-github',
     liveUrl: '#project-leaf-disease-demo',
